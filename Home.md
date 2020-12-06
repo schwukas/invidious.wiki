@@ -1,3 +1,3 @@
 **Home**
 
-[Export YouTube subscriptions](mep)
+[Export YouTube subscriptions](https://github.com/schwukas/invidious/wiki/Export-YouTube-subscriptions)
